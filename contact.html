@@ -8,83 +8,117 @@
 </head>
 <body>
 
-  <header>
+  <!-- Navigation -->
+  <header style="background: var(--bg-main); border-bottom: 1px solid var(--border-color); position: relative;">
     <div class="container nav-container">
-      <div class="logo">STUDIO ELEVATE</div>
+      <div class="logo">Studio Elevate<span>.</span></div>
+      
       <input type="checkbox" id="menu-toggle" class="menu-btn">
       <label for="menu-toggle" class="menu-icon">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </label>
+      
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="about.html">About</a>
-        <a href="contact.html">Contact</a>
+        <a href="services.html">Expertise</a>
+        <a href="about.html">Studio</a>
+        <a href="contact.html" class="active">Contact</a>
       </nav>
     </div>
   </header>
 
-  <section class="container">
-    <h1 class="section-title">Let's Talk About Your Space</h1>
-    
-    <div class="split-layout">
-      <!-- Contact Details -->
-      <div class="split-left">
-        <h2 style="margin-bottom: 30px;">Studio Information</h2>
-        
-        <div style="margin-bottom: 30px;">
-          <h4 style="color: var(--accent-color);">Visit Us</h4>
-          <p style="color: var(--text-light); margin-top: 5px;">
-            124 Minimalist Avenue<br>
-            Design District, Suite 400<br>
-            NY 10012
-          </p>
-        </div>
-
-        <div style="margin-bottom: 30px;">
-          <h4 style="color: var(--accent-color);">Contact</h4>
-          <p style="color: var(--text-light); margin-top: 5px;">
-            hello@studioelevate.com<br>
-            +1 (555) 123-4567
-          </p>
-        </div>
-
-        <div>
-          <h4 style="color: var(--accent-color);">Hours</h4>
-          <p style="color: var(--text-light); margin-top: 5px;">
-            Monday - Friday: 9:00 AM - 6:00 PM<br>
-            Saturday - Sunday: Closed
-          </p>
-        </div>
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header text-center" style="margin-bottom: 80px;">
+        <span class="subtitle">Start a Project</span>
+        <h2 style="font-size: 3.5rem;">Let's Talk About Your Space.</h2>
       </div>
+      
+      <div class="split-layout">
+        <!-- Contact Details -->
+        <div class="split-left" style="padding-right: 40px;">
+          <h3 style="font-size: 2rem; margin-bottom: 40px; color: var(--gold);">Studio Information</h3>
+          
+          <div style="margin-bottom: 40px;">
+            <h5 style="font-family: var(--font-sans); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;">Headquarters</h5>
+            <p style="color: var(--text-muted); font-weight: 300;">
+              124 Architecture Avenue<br>
+              Design District, Suite 400<br>
+              New York, NY 10012
+            </p>
+          </div>
 
-      <!-- Contact Form -->
-      <div class="split-right">
-        <form class="contact-form">
-          <input type="text" placeholder="Full Name" required>
-          <input type="email" placeholder="Email Address" required>
-          
-          <select required>
-            <option value="" disabled selected>Select Project Type</option>
-            <option value="residential">Residential Design</option>
-            <option value="commercial">Commercial Space</option>
-            <option value="furniture">Custom Furniture Styling</option>
-            <option value="other">Other Inquiry</option>
-          </select>
-          
-          <textarea placeholder="Tell us about your vision and space requirements..." required></textarea>
-          
-          <button type="submit" class="btn" style="width: 100%;">Send Message</button>
-        </form>
+          <div style="margin-bottom: 40px;">
+            <h5 style="font-family: var(--font-sans); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;">Direct Contact</h5>
+            <p style="color: var(--text-muted); font-weight: 300;">
+              hello@studioelevate.com<br>
+              +1 (555) 123-4567
+            </p>
+          </div>
+
+          <div>
+            <h5 style="font-family: var(--font-sans); text-transform: uppercase; letter-spacing: 1px; margin-bottom: 10px;">Operating Hours</h5>
+            <p style="color: var(--text-muted); font-weight: 300;">
+              Mon - Fri: 9:00 AM - 6:00 PM<br>
+              Sat - Sun: By Appointment Only
+            </p>
+          </div>
+        </div>
+
+        <!-- Luxury Contact Form -->
+        <div class="split-right">
+          <form class="contact-form">
+            <div class="input-group">
+              <input type="text" placeholder="Full Name" required>
+            </div>
+            
+            <div class="input-group">
+              <input type="email" placeholder="Email Address" required>
+            </div>
+            
+            <div class="input-group">
+              <select required>
+                <option value="" disabled selected>Nature of Inquiry</option>
+                <option value="residential">Residential Architecture</option>
+                <option value="commercial">Commercial / Cafe Design</option>
+                <option value="kitchen">Modular Kitchen Styling</option>
+                <option value="furniture">Custom Furniture Designing</option>
+                <option value="other">Press / Media</option>
+              </select>
+            </div>
+            
+            <div class="input-group">
+              <textarea placeholder="Tell us about your project vision..." required></textarea>
+            </div>
+            
+            <button type="submit" class="btn-gold" style="width: 100%; margin-top: 10px; text-align: center;">Submit Inquiry</button>
+          </form>
+        </div>
       </div>
     </div>
   </section>
 
+  <!-- Footer -->
   <footer>
     <div class="container">
-      <div class="footer-bottom" style="border-top: none;">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="logo" style="margin-bottom: 15px;">Studio Elevate<span>.</span></div>
+          <p style="max-width: 300px;">Crafting environments that merge structural discipline with tactile luxury.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4>
+          <a href="#">Instagram</a>
+          <a href="#">Behance</a>
+          <a href="#">Architectural Digest</a>
+        </div>
+        <div class="footer-col">
+          <h4>Inquiries</h4>
+          <p>hello@studioelevate.com</p>
+          <p>+91 98765 43210</p>
+        </div>
+      </div>
+      <div class="footer-bottom" style="border-top: none; padding-top: 0;">
         &copy; 2026 Studio Elevate. All rights reserved.
       </div>
     </div>

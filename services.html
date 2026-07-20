@@ -3,95 +3,128 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Studio Elevate | Services</title>
+  <title>Studio Elevate | Expertise</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
+  <header style="background: var(--bg-main); border-bottom: 1px solid var(--border-color); position: relative;">
     <div class="container nav-container">
-      <div class="logo">STUDIO ELEVATE</div>
+      <div class="logo">Studio Elevate<span>.</span></div>
       <input type="checkbox" id="menu-toggle" class="menu-btn">
       <label for="menu-toggle" class="menu-icon">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </label>
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="about.html">About</a>
+        <a href="services.html" class="active">Expertise</a>
+        <a href="about.html">Studio</a>
         <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
 
-  <section class="container">
-    <h1 class="section-title">Our Services</h1>
-    
-    <!-- Service 1 -->
-    <div class="service-row">
-      <div class="service-img">
-        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=800&q=80" alt="Residential Design">
+  <!-- Service 1 (Dark) -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Our Disciplines</span>
+        <h2>Areas of Expertise</h2>
       </div>
-      <div class="service-text">
-        <h2>Residential Design</h2>
-        <p>Comprehensive interior design services for private homes, from initial architectural concept to final styling.</p>
-        <ul>
-          <li>Concept Development & Space Planning</li>
-          <li>Material & Finish Selection</li>
-          <li>Custom Modular Kitchen Design</li>
-          <li>Project Management & Procurement</li>
-        </ul>
-        <a href="contact.html" class="btn">Inquire Now</a>
-      </div>
-    </div>
-
-    <!-- Service 2 -->
-    <div class="service-row">
-      <div class="service-img">
-        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Commercial Spaces">
-      </div>
-      <div class="service-text">
-        <h2>Commercial Spaces</h2>
-        <p>Elevating brand identities through physical environments. We design boutiques, modern cafes, and boutique hotel lobbies.</p>
-        <ul>
-          <li>Brand-aligned Interior Architecture</li>
-          <li>Lighting Design & Acoustics</li>
-          <li>Custom Millwork & Fixtures</li>
-          <li>Turnkey Implementation</li>
-        </ul>
-        <a href="contact.html" class="btn">Inquire Now</a>
+      <div class="service-row">
+        <div class="service-img-container"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1000&q=80" alt="Contemporary Living Spaces"></div>
+        <div class="service-text">
+          <span class="subtitle">01. Residential</span>
+          <h2>Contemporary Living Spaces</h2>
+          <p>We transform private residences into tailored sanctuaries focusing on ambient lighting and materials.</p>
+          <ul class="service-list">
+            <li>Spatial Planning & Flow</li>
+            <li>Gypsum Ceiling & Lighting Integration</li>
+          </ul>
+          <a href="contact.html" class="btn-gold">Commission Us</a>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- Service 3 -->
-    <div class="service-row">
-      <div class="service-img">
-        <img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=800&q=80" alt="Furniture Styling">
-      </div>
-      <div class="service-text">
-        <h2>Custom Furniture Styling</h2>
-        <p>Sourcing and placing the perfect pieces to complete your space. We balance aesthetics with ergonomics.</p>
-        <ul>
-          <li>Bespoke Furniture Design</li>
-          <li>Art & Accessory Curation</li>
-          <li>Textile Selection (Rugs, Drapes)</li>
-          <li>White-glove Delivery & Setup</li>
-        </ul>
-        <a href="contact.html" class="btn">Inquire Now</a>
+  <!-- Service 2 (White) -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="service-row">
+        <div class="service-img-container"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1000&q=80" alt="Commercial Environments"></div>
+        <div class="service-text">
+          <span class="subtitle">02. Commercial</span>
+          <h2>Cafe & Urban Environments</h2>
+          <p>Elevating brand identities through physical spaces. We design modern cafes and boutique environments.</p>
+          <ul class="service-list">
+            <li>Brand-aligned Interior Architecture</li>
+            <li>Acoustic & Mood Lighting Design</li>
+          </ul>
+          <a href="contact.html" class="btn-gold">Commission Us</a>
+        </div>
       </div>
     </div>
+  </section>
 
+  <!-- Service 3 (Dark) -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="service-row">
+        <div class="service-img-container"><img src="https://images.unsplash.com/photo-1556909211-36987daf7b4d?auto=format&fit=crop&w=1000&q=80" alt="Modular Kitchens"></div>
+        <div class="service-text">
+          <span class="subtitle">03. Specialized</span>
+          <h2>Modern Modular Kitchens</h2>
+          <p>The kitchen is the architectural heart of the home. We document and design the complete lifecycle of modular kitchens.</p>
+          <ul class="service-list">
+            <li>Ergonomic 3D Visualization</li>
+            <li>Custom Cabinetry & Millwork</li>
+          </ul>
+          <a href="contact.html" class="btn-gold">Commission Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service 4 (White) -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="service-row">
+        <div class="service-img-container"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" alt="Exterior Architecture"></div>
+        <div class="service-text">
+          <span class="subtitle">04. Architecture</span>
+          <h2>Exterior Architecture</h2>
+          <p>Bridging the gap between landscape and living space. We design striking modern facades and outdoor living zones.</p>
+          <ul class="service-list">
+            <li>Facade Concept & Modeling</li>
+            <li>Landscape Integration</li>
+          </ul>
+          <a href="contact.html" class="btn-gold">Commission Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service 5 (Dark) -->
+  <section class="section-padding">
+    <div class="container">
+      <div class="service-row">
+        <div class="service-img-container"><img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?auto=format&fit=crop&w=1000&q=80" alt="Custom Furniture"></div>
+        <div class="service-text">
+          <span class="subtitle">05. Bespoke</span>
+          <h2>Custom Furniture Designing</h2>
+          <p>Sourcing and crafting the perfect pieces to complete your space. We balance high-end aesthetics with everyday ergonomics.</p>
+          <ul class="service-list">
+            <li>Bespoke Furniture Fabrication</li>
+            <li>Art, Textile & Accessory Curation</li>
+          </ul>
+          <a href="contact.html" class="btn-gold">Commission Us</a>
+        </div>
+      </div>
+    </div>
   </section>
 
   <footer>
-    <div class="container">
-      <div class="footer-bottom" style="border-top: none;">
-        &copy; 2026 Studio Elevate. All rights reserved.
-      </div>
-    </div>
+    <div class="container"><div class="footer-bottom" style="border-top: none; padding-top: 0;">&copy; 2026 Studio Elevate. All rights reserved.</div></div>
   </footer>
-
 </body>
 </html>

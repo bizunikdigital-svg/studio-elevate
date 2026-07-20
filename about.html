@@ -3,74 +3,155 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Studio Elevate | About</title>
+  <title>Studio Elevate | The Studio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <header>
+  <header style="background: var(--bg-main); border-bottom: 1px solid var(--border-color); position: relative;">
     <div class="container nav-container">
-      <div class="logo">STUDIO ELEVATE</div>
+      <div class="logo">Studio Elevate<span>.</span></div>
       <input type="checkbox" id="menu-toggle" class="menu-btn">
       <label for="menu-toggle" class="menu-icon">
-        <span></span>
-        <span></span>
-        <span></span>
+        <span></span><span></span><span></span>
       </label>
       <nav class="nav-links">
         <a href="index.html">Home</a>
-        <a href="services.html">Services</a>
-        <a href="about.html">About</a>
+        <a href="services.html">Expertise</a>
+        <a href="about.html" class="active">Studio</a>
         <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
 
-  <section class="container">
-    <div class="split-layout">
-      <div class="split-left">
-        <!-- Editorial Portrait -->
-        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="Lead Designer">
+  <section class="section-padding">
+    <div class="container">
+      <!-- Philosophy Section -->
+      <div class="split-layout">
+        <div class="split-left portrait-wrapper">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=800&q=80" alt="Samannoy Das - Principal Designer">
+        </div>
+        <div class="split-right">
+          <span class="subtitle">Our Philosophy</span>
+          <h1>Designing the Backdrop for Modern Life.</h1>
+          <h5 style="color: var(--gold); font-family: var(--font-sans); letter-spacing: 1px; font-weight: 400; margin: 20px 0 30px;">
+            Led by Principal Designer, Samannoy Das
+          </h5>
+          <p style="color: var(--text-muted); margin-bottom: 20px;">
+            We approach design with a cinematic lens—treating every room as a scene where lighting, texture, and geometry perfectly align. Our aesthetic strips away the superfluous, leaving behind spaces that are profoundly elegant.
+          </p>
+<div class="signature-text">Samannoy Das</div>
+        </div>
       </div>
-      <div class="split-right">
-        <h1 style="margin-bottom: 20px;">Our Philosophy & Story</h1>
-        <h4 style="color: var(--accent-color); margin-bottom: 30px;">Led by Principal Designer, Samannoy Das</h4>
-        <p style="margin-bottom: 20px; color: var(--text-light);">
-          Studio Elevate was founded on a singular belief: the spaces we inhabit shape the lives we lead. We design interiors that strip away the superfluous, leaving only what is beautiful, functional, and deeply personal.
-        </p>
-        <p style="margin-bottom: 20px; color: var(--text-light);">
-          Our approach blends structural discipline with soft, tactile luxury. Whether conceptualizing a sleek, modern modular kitchen or opening up a residential living room to natural light, we prioritize spatial flow, sustainable materials, and warm ambient atmospheres.
-        </p>
-        <p style="color: var(--text-light);">
-          We don't just decorate; we create backdrops for life's most meaningful moments.
-        </p>
+      
+      <!-- Animated Stats Counters restored -->
+      <div class="stats-grid animate-up" id="counter-section">
+        <div class="stat-item">
+          <h3 class="counter" data-target="15">0</h3>
+          <p>Years of Excellence</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="120">0</h3>
+          <p>Projects Delivered</p>
+        </div>
+        <div class="stat-item">
+          <h3 class="counter" data-target="24">0</h3>
+          <p>Industry Awards</p>
+        </div>
       </div>
     </div>
+  </section>
 
-    <!-- Milestones -->
-    <div class="stats-grid">
-      <div class="stat-item">
-        <h3>10+</h3>
-        <p>Years Experience</p>
+  <!-- Our Team Section (White background to break it up slightly, matching aesthetic) -->
+  <section class="section-padding bg-white">
+    <div class="container">
+      <div class="section-header text-center">
+        <span class="subtitle">The Minds Behind The Magic</span>
+        <h2>Our Team</h2>
       </div>
-      <div class="stat-item">
-        <h3>150+</h3>
-        <p>Completed Projects</p>
+      
+      <div class="grid-3">
+        <div class="team-member">
+          <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80" alt="Samannoy Das">
+          <h3>Samannoy Das</h3>
+          <p>Principal Designer</p>
+        </div>
+        <div class="team-member">
+          <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=80" alt="Isabella Reed">
+          <h3>Isabella Reed</h3>
+          <p>Senior Architect</p>
+        </div>
+        <div class="team-member">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=80" alt="Marcus Vance">
+          <h3>Marcus Vance</h3>
+          <p>Project Manager</p>
+        </div>
       </div>
-      <div class="stat-item">
-        <h3>12</h3>
-        <p>Design Awards</p>
+    </div>
+  </section>
+
+  <!-- Recent Projects Slider (With Arrows) -->
+  <section class="section-padding">
+    <div class="container" style="padding-right: 0;">
+      <div class="section-header">
+        <span class="subtitle">Portfolio</span>
+        <h2>Our Recent Projects</h2>
+      </div>
+      
+      <div class="slider-wrapper">
+        <button class="slider-nav-btn prev" onclick="document.getElementById('recent-slider-studio').scrollBy({left: -420, behavior: 'smooth'})">&#10094;</button>
+        
+        <div class="slider-container" id="recent-slider-studio">
+          <div class="slider-track" style="padding-left: 10px;">
+            <div class="slider-item"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=600&q=80" alt="Project 1"></div>
+            <div class="slider-item"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=600&q=80" alt="Project 2"></div>
+            <div class="slider-item"><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=600&q=80" alt="Project 3"></div>
+            <div class="slider-item"><img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=600&q=80" alt="Project 4"></div>
+            <div class="slider-item"><img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Project 5"></div>
+            <div class="slider-item"><img src="https://images.unsplash.com/photo-1600210491369-e753d80a41f3?auto=format&fit=crop&w=600&q=80" alt="Project 6"></div>
+          </div>
+        </div>
+        
+        <button class="slider-nav-btn next" onclick="document.getElementById('recent-slider-studio').scrollBy({left: 420, behavior: 'smooth'})">&#10095;</button>
       </div>
     </div>
   </section>
 
   <footer>
-    <div class="container">
-      <div class="footer-bottom" style="border-top: none;">
-        &copy; 2026 Studio Elevate. All rights reserved.
-      </div>
-    </div>
+    <div class="container"><div class="footer-bottom" style="border-top: none; padding-top: 0;">&copy; 2026 Studio Elevate. All rights reserved.</div></div>
   </footer>
 
+  <!-- Vanilla JS for Counter Animation -->
+  <script>
+    const counters = document.querySelectorAll('.counter');
+    const speed = 200; 
+
+    const animateCounters = () => {
+      counters.forEach(counter => {
+        const updateCount = () => {
+          const target = +counter.getAttribute('data-target');
+          const count = +counter.innerText;
+          const inc = target / speed;
+
+          if (count < target) {
+            counter.innerText = Math.ceil(count + inc);
+            setTimeout(updateCount, 15);
+          } else {
+            counter.innerText = target + "+";
+          }
+        };
+        updateCount();
+      });
+    }
+
+    const observer = new IntersectionObserver((entries) => {
+      if(entries[0].isIntersecting) {
+        animateCounters();
+        observer.disconnect();
+      }
+    }, { threshold: 0.5 });
+
+    observer.observe(document.getElementById('counter-section'));
+  </script>
 </body>
 </html>
